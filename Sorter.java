@@ -1,9 +1,14 @@
 
 /**
- * Write a description of class Sorter here.
+ * A simple class with the APCSA sorting algorithms and step counting
+ * for comparisons and array modifications, along with some utility
+ * functions and some simple tests. 
+ * 
+ * This could be modified to take actual timing, collect aggregate data
+ * or to include other sorting algorithms. 
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Jason L. Oswald
+ * @version 2026.03.27.01
  */
 public class Sorter {
     private int[] original;
